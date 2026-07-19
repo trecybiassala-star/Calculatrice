@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculatrice Crédit Immobilier</title>
+    <link rel="stylesheet" href="Calculatrice.css">
+</head>
+
+<body>
+
+    <div class="az">
+
+        <h1>Calculatrice de crédit immobilier</h1>
+
+        <label>Montant (FCFA)</label>
+        <input type="number" id="montant">
+
+        <label>Taux annuel (%)</label>
+        <input type="number" id="taux">
+
+        <label>Durée (années)</label>
+        <input type="number" id="duree">
+
+        <button id="btn"
+            onclick="calculer()"
+            onmouseover="survol()"
+            onmouseout="sortie()">
+            Calculer
+        </button>
+
+        <div id="resultat">
+            <p id="mensualite"></p>
+            <p id="cout"></p>
+        </div>
+
+    </div>
+
+    <script src="CalculatriceContrôle.js"></script>
+
+</body>
+</html>
